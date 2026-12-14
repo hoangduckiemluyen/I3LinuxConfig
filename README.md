@@ -28,3 +28,6 @@ Step 4: Start I3 and enjoy
 ``` bash
 startx
 ```
+
+## 📸 Screenshot
+<img src="https://github.com/hoangduckiemluyen/I3LinuxConfig/blob/common/screenshot-1797258662" alt="screenshot">
