@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # install main packages
-sudo pacman -S i3-wm i3status alacritty thunar thunar-volman gvfs mousepad dmenu gtk3 gtk4 materia-gtk-theme ibus 
+sudo pacman -S i3-wm i3status alacritty thunar thunar-volman gvfs mousepad dmenu gtk3 gtk4 materia-gtk-theme maim ibus 
 echo -e "\n\n -------------------------------------------------- \n\n"
 yay -S ibus-bamboo
 echo -e "\n\n -------------------------------------------------- \n\n"
