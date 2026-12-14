@@ -1,4 +1,4 @@
-exec_always --no-startup-id xfsettingsd --sm-client-disable
+exec_always --no-startup-id gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 
 set_from_resource $bg     i3wm.background #222222
 set_from_resource $fg     i3wm.foreground #bbbbbb
