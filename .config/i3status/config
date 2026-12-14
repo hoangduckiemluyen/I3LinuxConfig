@@ -1,0 +1,42 @@
+general {
+        colors = false
+        interval = 5
+}
+
+order += "wireless _first_"
+order += "cpu_usage"
+order += "memory"
+order += "volume master"
+order += "battery all"
+order += "tztime local"
+
+wireless _first_ {
+        format_up = "WIFI: (%quality - %essid )"
+        format_down = "WIFI: Disconected"
+}
+
+volume master {
+    format = "VOLUME: %volume"
+    format_muted = "VOLUME: muted (%volume)"
+    device = "default"
+    mixer = "Master"
+    mixer_idx = 0
+}
+
+battery all {
+        format = "%status %percentage %remaining"
+}
+
+cpu_usage {
+        format = "CPU: %usage"
+}
+
+memory {
+        format = "RAM: %used / %total"
+        threshold_degraded = "10%"
+        format_degraded = "Low: %free"
+}
+
+tztime local {
+        format = "%H:%M:%S - %d/%m/%Y    "
+}
