@@ -3,32 +3,26 @@
 ## Installation
 
 
-Step 1: Install packages
 
-``` bash
-sudo pacman -S i3-wm i3status alacritty mousepad dmenu materia-gtk-theme
-```
-
-Step 2: Goto ``` HOME ``` directory 
-
-```  bash
-cd ~/
-```
-
-Step 3: Clone repository to  ``` HOME ``` directory 
+Step 1: Clone repository to  ``` HOME ``` directory 
 
 ```  bash
 git clone https://github.com/hoangduckiemluyen/I3LinuxConfig.git 
 
 ```
 
-Step 4: Copy all content to ``` HOME ``` directory
+Step 2: Go to ``` I3LinuxConfig ``` directory
 
 ```  bash
-cp ./I3LinuxConfig/* ./
+cd ./I3LinuxConfig/
 ```
 
-Step 5: Start i3
+Step 3: Run ``` install_arch.sh ``` (Arch Linux)
+``` bash
+./install_arch.sh
+```
+
+Step 3: Start I3 and enjoy
 ``` bash
 startx
 ```
