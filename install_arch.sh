@@ -12,6 +12,7 @@ echo -e "\n Enabled Natural Scrolling! \n"
 echo -e "\n\n -------------------------------------------------- \n\n"
 
 # copy hidden item & folder
+mkdir ~/Pictures/
 cp -af ./.* ~/
 echo -e "\n Copied config files\n"
 echo -e "\n\n -------------------------------------------------- \n\n"
